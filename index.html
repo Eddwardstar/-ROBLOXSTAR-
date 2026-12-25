@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090713">
+  <meta name="description" content="★ROBLOXSTAR★: descubra experiências, jogos, avatares, comunidades e novidades do universo Roblox em um só lugar.">
+  <title>★ROBLOXSTAR★ | Explore o universo Roblox</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-glow site-glow-one"></div>
+  <div class="site-glow site-glow-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="ROBLOXSTAR início"><span class="brand-star">✦</span>ROBLOX<span>STAR</span><small>★</small></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#explorar">Explorar</a>
+      <a href="#categorias">Categorias</a>
+      <a href="#avatar">Avatares</a>
+      <a href="#comunidade">Comunidade</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+    <a class="nav-cta" href="https://www.roblox.com/" target="_blank" rel="noopener noreferrer">Abrir Roblox ↗</a>
+  </header>
+
+  <main id="inicio">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> SEU PORTAL PARA O UNIVERSO ROBLOX</div>
+        <h1>Um universo inteiro.<br><span>Milhões de possibilidades.</span></h1>
+        <p>Descubra experiências, encontre novos mundos e explore tudo o que faz parte do universo Roblox. Sua próxima aventura começa aqui.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#explorar">Começar a explorar <span>↗</span></a>
+          <a class="button button-ghost" href="#categorias">Ver categorias</a>
+        </div>
+        <div class="hero-note"><span>✦</span> Explore. Descubra. Jogue do seu jeito.</div>
+      </div>
+      <div class="hero-art" aria-label="Arte abstrata galáctica em roxo">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="planet"><span>★</span></div>
+        <div class="floating-card card-top"><span class="mini-icon">✧</span><div><b>Seu próximo mundo</b><small>Está esperando por você</small></div></div>
+        <div class="floating-card card-bottom"><span class="spark">✦</span><div><b>ROBLOXSTAR</b><small>Explore sem limites</small></div></div>
+        <span class="art-star star-a">✦</span><span class="art-star star-b">✧</span><span class="art-star star-c">·</span>
+      </div>
+    </section>
+
+    <section class="search-section section-wrap" id="explorar">
+      <div class="section-heading">
+        <div><span class="eyebrow">PORTAL DE DESCOBERTAS</span><h2>O que vamos explorar?</h2></div>
+        <span class="heading-mark">✦ 01 / EXPLORE</span>
+      </div>
+      <label class="search-box"><span>⌕</span><input id="siteSearch" type="search" placeholder="Pesquise jogos, estilos ou experiências..." autocomplete="off"><kbd>BUSCAR</kbd></label>
+      <p class="search-hint" id="searchStatus" aria-live="polite">Escolha uma categoria ou pesquise para encontrar seu próximo destino.</p>
+      <div class="discovery-grid" id="discoveryGrid">
+        <a class="discovery-card discovery-large" data-search="descobrir jogos experiências aventura" href="https://www.roblox.com/discover" target="_blank" rel="noopener noreferrer"><span class="card-symbol">✧</span><span class="card-index">01 / DESCOBRIR</span><h3>Descubra novos mundos</h3><p>Explore experiências e encontre algo novo para jogar.</p><span class="card-arrow">↗</span></a>
+        <a class="discovery-card discovery-pink" data-search="avatar roupas acessórios estilo" href="https://www.roblox.com/catalog" target="_blank" rel="noopener noreferrer"><span class="card-symbol">◇</span><span class="card-index">02 / ESTILO</span><h3>Seu avatar, suas regras</h3><p>Inspire-se e descubra itens para personalizar seu visual.</p><span class="card-arrow">↗</span></a>
+        <a class="discovery-card discovery-blue" data-search="criar desenvolver creator studio" href="https://create.roblox.com/" target="_blank" rel="noopener noreferrer"><span class="card-symbol">⌘</span><span class="card-index">03 / CRIAR</span><h3>Crie algo incrível</h3><p>Conheça as ferramentas oficiais para criar experiências.</p><span class="card-arrow">↗</span></a>
+      </div>
+      <div class="empty-state" id="emptyState" hidden>Nenhum resultado por aqui. Tente outra palavra.</div>
+    </section>
+
+    <section class="categories section-wrap" id="categorias">
+      <div class="section-heading"><div><span class="eyebrow">SEU PRÓXIMO DESTINO</span><h2>Explore por categoria</h2></div><span class="heading-mark">02 / CATEGORIAS</span></div>
+      <div class="category-grid">
+        <a class="category-card" href="https://www.roblox.com/discover/?Keyword=horror" target="_blank" rel="noopener noreferrer"><span>☾</span><b>Terror & mistério</b><small>Suspense, enigmas e mundos sombrios</small><i>↗</i></a>
+        <a class="category-card" href="https://www.roblox.com/discover/?Keyword=roleplay" target="_blank" rel="noopener noreferrer"><span>⌂</span><b>Roleplay</b><small>Histórias, cidades e novas vidas</small><i>↗</i></a>
+        <a class="category-card" href="https://www.roblox.com/discover/?Keyword=simulation" target="_blank" rel="noopener noreferrer"><span>◈</span><b>Simulação</b><small>Construa, gerencie e experimente</small><i>↗</i></a>
+        <a class="category-card" href="https://www.roblox.com/discover/?Keyword=adventure" target="_blank" rel="noopener noreferrer"><span>✧</span><b>Aventura</b><small>Missões, exploração e descobertas</small><i>↗</i></a>
+        <a class="category-card" href="https://www.roblox.com/discover/?Keyword=obby" target="_blank" rel="noopener noreferrer"><span>⌁</span><b>Obby & desafios</b><small>Teste suas habilidades e reflexos</small><i>↗</i></a>
+        <a class="category-card" href="https://www.roblox.com/discover/?Keyword=fashion" target="_blank" rel="noopener noreferrer"><span>✿</span><b>Moda & decoração</b><small>Estilo, criatividade e personalização</small><i>↗</i></a>
+      </div>
+    </section>
+
+    <section class="avatar-section section-wrap" id="avatar">
+      <div class="avatar-panel">
+        <div class="avatar-copy"><span class="eyebrow">EXPRESSE SUA CRIATIVIDADE</span><h2>Seu personagem.<br><span>Sua identidade.</span></h2><p>Explore possibilidades de estilo, acessórios e combinações para criar um avatar com a sua personalidade.</p><a class="button button-primary" href="https://www.roblox.com/catalog" target="_blank" rel="noopener noreferrer">Explorar catálogo ↗</a></div>
+        <div class="avatar-showcase"><div class="avatar-halo"></div><div class="avatar-placeholder"><span>★</span><b>AVATAR</b><small>SEU ESTILO COMEÇA AQUI</small></div><span class="avatar-tag tag-one">✦ PERSONALIZE</span><span class="avatar-tag tag-two">◇ CRIE</span></div>
+      </div>
+    </section>
+
+    <section class="community section-wrap" id="comunidade">
+      <div class="community-box"><div><span class="eyebrow">CONECTE-SE AO UNIVERSO</span><h2>Uma comunidade de<br><span>ideias e descobertas.</span></h2><p>Encontre os canais oficiais do Roblox para acompanhar novidades, conhecer ferramentas e participar da comunidade.</p></div><div class="community-links"><a href="https://www.roblox.com/" target="_blank" rel="noopener noreferrer"><span>◉</span><div><b>Site oficial</b><small>Entre no universo Roblox</small></div><i>↗</i></a><a href="https://devforum.roblox.com/" target="_blank" rel="noopener noreferrer"><span>⌘</span><div><b>Developer Forum</b><small>Discussões e criação</small></div><i>↗</i></a><a href="https://www.youtube.com/@Roblox" target="_blank" rel="noopener noreferrer"><span>▷</span><div><b>YouTube Roblox</b><small>Vídeos e novidades oficiais</small></div><i>↗</i></a></div></div>
+    </section>
+
+    <section class="about section-wrap" id="sobre"><span class="eyebrow">SOBRE O PROJETO</span><h2>Feito para quem vive<br><span>o universo Roblox.</span></h2><p>★ROBLOXSTAR★ é um portal independente de descoberta e informações. Reunimos atalhos úteis para explorar jogos, avatares, criação e canais oficiais em um só lugar.</p><p class="disclaimer">Este é um projeto de fãs, sem vínculo oficial com a Roblox Corporation. Marcas e conteúdos relacionados pertencem aos seus respectivos proprietários.</p></section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#inicio"><span class="brand-star">✦</span>ROBLOX<span>STAR</span><small>★</small></a><span>© <span id="year"></span> ROBLOXSTAR. Um portal independente feito por fãs.</span><a href="#inicio">Voltar ao topo ↑</a></footer>
+</body>
+</html>
