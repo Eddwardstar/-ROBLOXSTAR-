@@ -1,0 +1,11 @@
+const KEY="robloxstar:favorites:v1";
+const list=document.querySelector("#favoritesList");
+const count=document.querySelector("#favoritesCount");
+const empty=document.querySelector("#favoritesEmpty");
+const clear=document.querySelector("#clearFavorites");
+function readFavorites(){try{const value=JSON.parse(localStorage.getItem(KEY)||"[]");return Array.isArray(value)?value:[]}catch{return[]}}
+function saveFavorites(items){localStorage.setItem(KEY,JSON.stringify(items));render()}
+function render(){const items=readFavorites();count.textContent=items.length+(items.length===1?" item salvo":" itens salvos");empty.hidden=items.length!==0;list.innerHTML="";items.forEach(item=>{const card=document.createElement("article");card.className="subpage-card";const icon=document.createElement("span");icon.className="subpage-icon";icon.textContent="★";const title=document.createElement("h2");title.textContent=item.title;const desc=document.createElement("p");desc.textContent="Atalho salvo nesta coleção.";const open=document.createElement("a");open.className="favorite-open";open.href=item.url;open.target="_blank";open.rel="noopener noreferrer";open.textContent="Abrir destino ↗";const remove=document.createElement("button");remove.className="favorite-remove";remove.type="button";remove.textContent="Remover";remove.addEventListener("click",()=>saveFavorites(readFavorites().filter(x=>x.id!==item.id)));card.append(icon,title,desc,open,remove);list.append(card)})}
+if(clear)clear.addEventListener("click",()=>{if(readFavorites().length&&confirm("Remover todos os favoritos salvos neste navegador?"))saveFavorites([])});
+window.ROBLOXSTAR_FAVORITES={add(item){if(!item||!item.title||!item.url)return false;const items=readFavorites();if(!items.some(x=>x.id===item.id)){items.unshift({id:item.id||item.url,title:item.title,url:item.url});localStorage.setItem(KEY,JSON.stringify(items))}return true},has(id){return readFavorites().some(x=>x.id===id)},remove(id){localStorage.setItem(KEY,JSON.stringify(readFavorites().filter(x=>x.id!==id)))},list:readFavorites};
+render();
