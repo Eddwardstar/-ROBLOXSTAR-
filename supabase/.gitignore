@@ -1,0 +1,4 @@
+# Local-only configuration. Never commit credentials.
+.env
+.env.*
+!.env.example
